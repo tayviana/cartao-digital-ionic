@@ -1,20 +1,31 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
+<ion-header>
+  <ion-toolbar color="primary">
     <ion-title>
-      Blank
+      Cartão de Identificação
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding ion-text-center">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <ion-avatar style="width: 150px; height: 150px; margin: 20px auto;">
+    <img src="assets/minha-foto.jpg" alt="Minha Foto de Perfil" />
+  </ion-avatar>
+
+  <h1>Taiane Viana</h1>
+
+  <ion-chip>
+    <ion-label>Turma: Análise e Desenvolvimento de Sistemas</ion-label>
+  </ion-chip>
+  <ion-chip>
+    <ion-label>matrícula: 24109537  </ion-label>
+  </ion-chip>
+  <ion-chip>
+    <ion-label>código da turma: [PAS23103] (2025-2-PAS23103-CG-ADS0301N) </ion-label>
+  </ion-chip>
+
+  <ion-button expand="block" routerLink="/sobre" class="ion-margin-top">
+    Sobre Mim
+  </ion-button>
+
 </ion-content>
